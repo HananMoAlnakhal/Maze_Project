@@ -1,0 +1,24 @@
+[6.179s] Invoking command in '/home/hanan/Maze_Project/src/maze_navigation': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/hanan/Maze_Project/build/maze_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hanan/Maze_Project/install/maze_navigation/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/maze_navigation build --build-base /home/hanan/Maze_Project/build/maze_navigation/build install --record /home/hanan/Maze_Project/build/maze_navigation/install.log --single-version-externally-managed install_data
+[7.461s] running egg_info
+[7.528s] writing ../../build/maze_navigation/maze_navigation.egg-info/PKG-INFO
+[7.532s] writing dependency_links to ../../build/maze_navigation/maze_navigation.egg-info/dependency_links.txt
+[7.536s] writing entry points to ../../build/maze_navigation/maze_navigation.egg-info/entry_points.txt
+[7.536s] writing requirements to ../../build/maze_navigation/maze_navigation.egg-info/requires.txt
+[7.536s] writing top-level names to ../../build/maze_navigation/maze_navigation.egg-info/top_level.txt
+[7.689s] reading manifest file '../../build/maze_navigation/maze_navigation.egg-info/SOURCES.txt'
+[7.708s] writing manifest file '../../build/maze_navigation/maze_navigation.egg-info/SOURCES.txt'
+[7.710s] running build
+[7.710s] running build_py
+[7.712s] copying maze_navigation/potential_field_planner.py -> /home/hanan/Maze_Project/build/maze_navigation/build/lib/maze_navigation
+[7.715s] running install
+[7.743s] running install_lib
+[7.821s] copying /home/hanan/Maze_Project/build/maze_navigation/build/lib/maze_navigation/potential_field_planner.py -> /home/hanan/Maze_Project/install/maze_navigation/lib/python3.12/site-packages/maze_navigation
+[7.821s] byte-compiling /home/hanan/Maze_Project/install/maze_navigation/lib/python3.12/site-packages/maze_navigation/potential_field_planner.py to potential_field_planner.cpython-312.pyc
+[7.826s] running install_data
+[7.829s] running install_egg_info
+[7.956s] removing '/home/hanan/Maze_Project/install/maze_navigation/lib/python3.12/site-packages/maze_navigation-0.0.1-py3.12.egg-info' (and everything under it)
+[7.961s] Copying ../../build/maze_navigation/maze_navigation.egg-info to /home/hanan/Maze_Project/install/maze_navigation/lib/python3.12/site-packages/maze_navigation-0.0.1-py3.12.egg-info
+[8.011s] running install_scripts
+[9.024s] Installing potential_field_planner script to /home/hanan/Maze_Project/install/maze_navigation/lib/maze_navigation
+[9.031s] writing list of installed files to '/home/hanan/Maze_Project/build/maze_navigation/install.log'
+[9.256s] Invoked command in '/home/hanan/Maze_Project/src/maze_navigation' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/hanan/Maze_Project/build/maze_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hanan/Maze_Project/install/maze_navigation/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/maze_navigation build --build-base /home/hanan/Maze_Project/build/maze_navigation/build install --record /home/hanan/Maze_Project/build/maze_navigation/install.log --single-version-externally-managed install_data

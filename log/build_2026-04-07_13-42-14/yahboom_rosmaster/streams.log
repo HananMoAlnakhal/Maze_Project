@@ -1,0 +1,76 @@
+[0.038s] Invoking command in '/home/hanan/Maze_Project/build/yahboom_rosmaster': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hanan/Maze_Project/build/yahboom_rosmaster -- -j2 -l2
+[0.108s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.579s] -- Found urdf_tutorial: 1.1.0 (/opt/ros/jazzy/share/urdf_tutorial/cmake)
+[0.580s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.803s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.803s] -- Configured 'flake8' exclude dirs and/or files: 
+[0.804s] -- Added test 'lint_cmake' to check CMake code style
+[0.807s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.813s] -- Added test 'xmllint' to check XML markup files
+[0.818s] -- Configuring done (0.7s)
+[0.831s] -- Generating done (0.0s)
+[0.838s] -- Build files have been written to: /home/hanan/Maze_Project/build/yahboom_rosmaster
+[0.897s] Invoked command in '/home/hanan/Maze_Project/build/yahboom_rosmaster' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hanan/Maze_Project/build/yahboom_rosmaster -- -j2 -l2
+[0.916s] Invoking command in '/home/hanan/Maze_Project/build/yahboom_rosmaster': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hanan/Maze_Project/build/yahboom_rosmaster
+[0.931s] -- Install configuration: ""
+[0.933s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes
+[0.933s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/intel_realsense
+[0.933s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/intel_realsense/visual
+[0.933s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/intel_realsense/visual/d435.stl
+[0.933s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rosmaster_x3
+[0.933s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rosmaster_x3/visual
+[0.933s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rosmaster_x3/visual/camera_link.STL
+[0.936s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rosmaster_x3/visual/back_left_wheel_X3.STL
+[0.937s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rosmaster_x3/visual/laser_link.STL
+[0.937s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rosmaster_x3/visual/back_right_wheel_X3.STL
+[0.938s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rosmaster_x3/visual/front_right_wheel_X3.STL
+[0.938s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rosmaster_x3/visual/front_left_wheel_X3.STL
+[0.938s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rosmaster_x3/visual/base_link_X3.STL
+[0.938s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rplidar
+[0.939s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rplidar/rplidar_s2.stl
+[0.939s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf
+[0.939s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/control
+[0.939s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/robots
+[0.940s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/robots/rosmaster_x3.urdf.xacro
+[0.940s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/mech
+[0.940s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/mech/mecanum_wheel.urdf.xacro
+[0.940s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/mech/rosmaster_x3_base.urdf.xacro
+[0.940s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/sensors
+[0.940s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/sensors/lidar.urdf.xacro
+[0.940s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/sensors/rgbd_camera.urdf.xacro
+[0.940s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/sensors/imu.urdf.xacro
+[0.940s] -- Installing: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/launch
+[0.940s] -- Installing: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/launch/gazebo_launch.py
+[0.940s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf
+[0.940s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/control
+[0.941s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/robots
+[0.941s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/robots/rosmaster_x3.urdf.xacro
+[0.941s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/mech
+[0.941s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/mech/mecanum_wheel.urdf.xacro
+[0.941s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/mech/rosmaster_x3_base.urdf.xacro
+[0.941s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/sensors
+[0.941s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/sensors/lidar.urdf.xacro
+[0.941s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/sensors/rgbd_camera.urdf.xacro
+[0.941s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/sensors/imu.urdf.xacro
+[0.941s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes
+[0.941s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/intel_realsense
+[0.941s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/intel_realsense/visual
+[0.941s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/intel_realsense/visual/d435.stl
+[0.942s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rosmaster_x3
+[0.942s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rosmaster_x3/visual
+[0.942s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rosmaster_x3/visual/camera_link.STL
+[0.942s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rosmaster_x3/visual/back_left_wheel_X3.STL
+[0.942s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rosmaster_x3/visual/laser_link.STL
+[0.942s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rosmaster_x3/visual/back_right_wheel_X3.STL
+[0.942s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rosmaster_x3/visual/front_right_wheel_X3.STL
+[0.942s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rosmaster_x3/visual/front_left_wheel_X3.STL
+[0.942s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rosmaster_x3/visual/base_link_X3.STL
+[0.942s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rplidar
+[0.942s] -- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rplidar/rplidar_s2.stl
+[0.950s] [31mCMake Error at cmake_install.cmake:53 (file):
+[0.950s]   file INSTALL cannot find
+[0.950s]   "/home/hanan/Maze_Project/src/robo_body/yahboom_rosmaster/worlds": No such
+[0.950s]   file or directory.
+[0.950s] 
+[0.950s] [0m
+[0.953s] Invoked command in '/home/hanan/Maze_Project/build/yahboom_rosmaster' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hanan/Maze_Project/build/yahboom_rosmaster

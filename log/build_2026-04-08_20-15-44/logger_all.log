@@ -1,0 +1,203 @@
+[6.212s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[6.213s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=2, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x746f1ffac950>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x746f1ffac620>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x746f1ffac620>>, mixin_verb=('build',))
+[7.817s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[7.818s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[7.818s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[7.819s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[7.819s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[7.819s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[7.819s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/hanan/Maze_Project'
+[7.820s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[7.822s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[7.822s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[7.824s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[7.824s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[7.825s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[7.825s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[7.825s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[7.825s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[8.386s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[8.387s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[8.388s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[8.388s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[8.388s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[8.390s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[8.391s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[8.391s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[8.392s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[8.392s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[8.393s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[8.394s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[8.394s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[8.394s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[8.395s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[8.395s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[8.396s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[8.396s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[8.397s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[8.398s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[8.398s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[8.398s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[8.399s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[8.399s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[8.399s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[8.400s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[8.401s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[8.401s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[8.401s] Level 1:colcon.colcon_core.package_identification:_identify(src/maze_navigation) by extensions ['ignore', 'ignore_ament_install']
+[8.402s] Level 1:colcon.colcon_core.package_identification:_identify(src/maze_navigation) by extension 'ignore'
+[8.402s] Level 1:colcon.colcon_core.package_identification:_identify(src/maze_navigation) by extension 'ignore_ament_install'
+[8.403s] Level 1:colcon.colcon_core.package_identification:_identify(src/maze_navigation) by extensions ['colcon_pkg']
+[8.403s] Level 1:colcon.colcon_core.package_identification:_identify(src/maze_navigation) by extension 'colcon_pkg'
+[8.404s] Level 1:colcon.colcon_core.package_identification:_identify(src/maze_navigation) by extensions ['colcon_meta']
+[8.404s] Level 1:colcon.colcon_core.package_identification:_identify(src/maze_navigation) by extension 'colcon_meta'
+[8.404s] Level 1:colcon.colcon_core.package_identification:_identify(src/maze_navigation) by extensions ['ros']
+[8.404s] Level 1:colcon.colcon_core.package_identification:_identify(src/maze_navigation) by extension 'ros'
+[8.463s] DEBUG:colcon.colcon_core.package_identification:Package 'src/maze_navigation' with type 'ros.ament_python' and name 'maze_navigation'
+[8.463s] Level 1:colcon.colcon_core.package_identification:_identify(src/robo_body) by extensions ['ignore', 'ignore_ament_install']
+[8.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/robo_body) by extension 'ignore'
+[8.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/robo_body) by extension 'ignore_ament_install'
+[8.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/robo_body) by extensions ['colcon_pkg']
+[8.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/robo_body) by extension 'colcon_pkg'
+[8.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/robo_body) by extensions ['colcon_meta']
+[8.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/robo_body) by extension 'colcon_meta'
+[8.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/robo_body) by extensions ['ros']
+[8.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/robo_body) by extension 'ros'
+[8.465s] Level 1:colcon.colcon_core.package_identification:_identify(src/robo_body) by extensions ['cmake', 'python']
+[8.465s] Level 1:colcon.colcon_core.package_identification:_identify(src/robo_body) by extension 'cmake'
+[8.465s] Level 1:colcon.colcon_core.package_identification:_identify(src/robo_body) by extension 'python'
+[8.465s] Level 1:colcon.colcon_core.package_identification:_identify(src/robo_body) by extensions ['python_setup_py']
+[8.466s] Level 1:colcon.colcon_core.package_identification:_identify(src/robo_body) by extension 'python_setup_py'
+[8.466s] Level 1:colcon.colcon_core.package_identification:_identify(src/robo_body/yahboom_rosmaster) by extensions ['ignore', 'ignore_ament_install']
+[8.466s] Level 1:colcon.colcon_core.package_identification:_identify(src/robo_body/yahboom_rosmaster) by extension 'ignore'
+[8.466s] Level 1:colcon.colcon_core.package_identification:_identify(src/robo_body/yahboom_rosmaster) by extension 'ignore_ament_install'
+[8.467s] Level 1:colcon.colcon_core.package_identification:_identify(src/robo_body/yahboom_rosmaster) by extensions ['colcon_pkg']
+[8.467s] Level 1:colcon.colcon_core.package_identification:_identify(src/robo_body/yahboom_rosmaster) by extension 'colcon_pkg'
+[8.467s] Level 1:colcon.colcon_core.package_identification:_identify(src/robo_body/yahboom_rosmaster) by extensions ['colcon_meta']
+[8.467s] Level 1:colcon.colcon_core.package_identification:_identify(src/robo_body/yahboom_rosmaster) by extension 'colcon_meta'
+[8.467s] Level 1:colcon.colcon_core.package_identification:_identify(src/robo_body/yahboom_rosmaster) by extensions ['ros']
+[8.467s] Level 1:colcon.colcon_core.package_identification:_identify(src/robo_body/yahboom_rosmaster) by extension 'ros'
+[8.475s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robo_body/yahboom_rosmaster' with type 'ros.ament_cmake' and name 'yahboom_rosmaster'
+[8.475s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[8.475s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[8.475s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[8.476s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[8.476s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[9.116s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[9.116s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[9.705s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /home/hanan/Maze_Project/install
+[9.807s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 426 installed packages in /opt/ros/jazzy
+[9.821s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[16.419s] Level 5:colcon.colcon_core.verb:set package 'maze_navigation' build argument 'cmake_args' from command line to 'None'
+[16.419s] Level 5:colcon.colcon_core.verb:set package 'maze_navigation' build argument 'cmake_target' from command line to 'None'
+[16.419s] Level 5:colcon.colcon_core.verb:set package 'maze_navigation' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[16.419s] Level 5:colcon.colcon_core.verb:set package 'maze_navigation' build argument 'cmake_clean_cache' from command line to 'False'
+[16.419s] Level 5:colcon.colcon_core.verb:set package 'maze_navigation' build argument 'cmake_clean_first' from command line to 'False'
+[16.419s] Level 5:colcon.colcon_core.verb:set package 'maze_navigation' build argument 'cmake_force_configure' from command line to 'False'
+[16.419s] Level 5:colcon.colcon_core.verb:set package 'maze_navigation' build argument 'ament_cmake_args' from command line to 'None'
+[16.419s] Level 5:colcon.colcon_core.verb:set package 'maze_navigation' build argument 'catkin_cmake_args' from command line to 'None'
+[16.419s] Level 5:colcon.colcon_core.verb:set package 'maze_navigation' build argument 'catkin_skip_building_tests' from command line to 'False'
+[16.420s] DEBUG:colcon.colcon_core.verb:Building package 'maze_navigation' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hanan/Maze_Project/build/maze_navigation', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hanan/Maze_Project/install/maze_navigation', 'merge_install': False, 'path': '/home/hanan/Maze_Project/src/maze_navigation', 'symlink_install': False, 'test_result_base': None}
+[16.420s] Level 5:colcon.colcon_core.verb:set package 'yahboom_rosmaster' build argument 'cmake_args' from command line to 'None'
+[16.420s] Level 5:colcon.colcon_core.verb:set package 'yahboom_rosmaster' build argument 'cmake_target' from command line to 'None'
+[16.420s] Level 5:colcon.colcon_core.verb:set package 'yahboom_rosmaster' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[16.420s] Level 5:colcon.colcon_core.verb:set package 'yahboom_rosmaster' build argument 'cmake_clean_cache' from command line to 'False'
+[16.421s] Level 5:colcon.colcon_core.verb:set package 'yahboom_rosmaster' build argument 'cmake_clean_first' from command line to 'False'
+[16.421s] Level 5:colcon.colcon_core.verb:set package 'yahboom_rosmaster' build argument 'cmake_force_configure' from command line to 'False'
+[16.421s] Level 5:colcon.colcon_core.verb:set package 'yahboom_rosmaster' build argument 'ament_cmake_args' from command line to 'None'
+[16.421s] Level 5:colcon.colcon_core.verb:set package 'yahboom_rosmaster' build argument 'catkin_cmake_args' from command line to 'None'
+[16.421s] Level 5:colcon.colcon_core.verb:set package 'yahboom_rosmaster' build argument 'catkin_skip_building_tests' from command line to 'False'
+[16.421s] DEBUG:colcon.colcon_core.verb:Building package 'yahboom_rosmaster' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hanan/Maze_Project/build/yahboom_rosmaster', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hanan/Maze_Project/install/yahboom_rosmaster', 'merge_install': False, 'path': '/home/hanan/Maze_Project/src/robo_body/yahboom_rosmaster', 'symlink_install': False, 'test_result_base': None}
+[16.421s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[16.448s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[16.448s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/hanan/Maze_Project/src/maze_navigation' with build type 'ament_python'
+[16.449s] Level 1:colcon.colcon_core.shell:create_environment_hook('maze_navigation', 'ament_prefix_path')
+[16.800s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[16.801s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hanan/Maze_Project/install/maze_navigation/share/maze_navigation/hook/ament_prefix_path.ps1'
+[16.830s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hanan/Maze_Project/install/maze_navigation/share/maze_navigation/hook/ament_prefix_path.dsv'
+[16.845s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hanan/Maze_Project/install/maze_navigation/share/maze_navigation/hook/ament_prefix_path.sh'
+[16.864s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[16.865s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[16.897s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/hanan/Maze_Project/src/robo_body/yahboom_rosmaster' with build type 'ament_cmake'
+[16.899s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/hanan/Maze_Project/src/robo_body/yahboom_rosmaster'
+[16.899s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[16.900s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[18.736s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/hanan/Maze_Project/src/maze_navigation'
+[18.737s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[18.737s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[18.842s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hanan/Maze_Project/build/yahboom_rosmaster': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hanan/Maze_Project/install/maze_navigation:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hanan/Maze_Project/build/yahboom_rosmaster -- -j2 -l2
+[21.055s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hanan/Maze_Project/build/yahboom_rosmaster' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hanan/Maze_Project/install/maze_navigation:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hanan/Maze_Project/build/yahboom_rosmaster -- -j2 -l2
+[21.263s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hanan/Maze_Project/build/yahboom_rosmaster': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hanan/Maze_Project/install/maze_navigation:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hanan/Maze_Project/build/yahboom_rosmaster
+[21.629s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(yahboom_rosmaster)
+[21.635s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hanan/Maze_Project/build/yahboom_rosmaster' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hanan/Maze_Project/install/maze_navigation:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hanan/Maze_Project/build/yahboom_rosmaster
+[21.994s] Level 1:colcon.colcon_core.environment:checking '/home/hanan/Maze_Project/install/yahboom_rosmaster' for CMake module files
+[21.999s] Level 1:colcon.colcon_core.environment:checking '/home/hanan/Maze_Project/install/yahboom_rosmaster' for CMake config files
+[22.001s] Level 1:colcon.colcon_core.shell:create_environment_hook('yahboom_rosmaster', 'cmake_prefix_path')
+[22.001s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/hook/cmake_prefix_path.ps1'
+[22.004s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/hook/cmake_prefix_path.dsv'
+[22.007s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/hook/cmake_prefix_path.sh'
+[22.011s] Level 1:colcon.colcon_core.environment:checking '/home/hanan/Maze_Project/install/yahboom_rosmaster/bin'
+[22.015s] Level 1:colcon.colcon_core.environment:checking '/home/hanan/Maze_Project/install/yahboom_rosmaster/lib/pkgconfig/yahboom_rosmaster.pc'
+[22.018s] Level 1:colcon.colcon_core.environment:checking '/home/hanan/Maze_Project/install/yahboom_rosmaster/lib/python3.12/site-packages'
+[22.029s] Level 1:colcon.colcon_core.environment:checking '/home/hanan/Maze_Project/install/yahboom_rosmaster/bin'
+[22.032s] INFO:colcon.colcon_core.shell:Creating package script '/home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/package.ps1'
+[22.045s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/package.dsv'
+[22.069s] INFO:colcon.colcon_core.shell:Creating package script '/home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/package.sh'
+[22.093s] INFO:colcon.colcon_core.shell:Creating package script '/home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/package.bash'
+[22.139s] INFO:colcon.colcon_core.shell:Creating package script '/home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/package.zsh'
+[22.198s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/hanan/Maze_Project/install/yahboom_rosmaster/share/colcon-core/packages/yahboom_rosmaster)
+[22.200s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(yahboom_rosmaster)
+[22.200s] Level 1:colcon.colcon_core.environment:checking '/home/hanan/Maze_Project/install/yahboom_rosmaster' for CMake module files
+[22.205s] Level 1:colcon.colcon_core.environment:checking '/home/hanan/Maze_Project/install/yahboom_rosmaster' for CMake config files
+[22.208s] Level 1:colcon.colcon_core.shell:create_environment_hook('yahboom_rosmaster', 'cmake_prefix_path')
+[22.208s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/hook/cmake_prefix_path.ps1'
+[22.213s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/hook/cmake_prefix_path.dsv'
+[22.214s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/hook/cmake_prefix_path.sh'
+[22.218s] Level 1:colcon.colcon_core.environment:checking '/home/hanan/Maze_Project/install/yahboom_rosmaster/bin'
+[22.219s] Level 1:colcon.colcon_core.environment:checking '/home/hanan/Maze_Project/install/yahboom_rosmaster/lib/pkgconfig/yahboom_rosmaster.pc'
+[22.220s] Level 1:colcon.colcon_core.environment:checking '/home/hanan/Maze_Project/install/yahboom_rosmaster/lib/python3.12/site-packages'
+[22.221s] Level 1:colcon.colcon_core.environment:checking '/home/hanan/Maze_Project/install/yahboom_rosmaster/bin'
+[22.222s] INFO:colcon.colcon_core.shell:Creating package script '/home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/package.ps1'
+[22.226s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/package.dsv'
+[22.229s] INFO:colcon.colcon_core.shell:Creating package script '/home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/package.sh'
+[22.232s] INFO:colcon.colcon_core.shell:Creating package script '/home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/package.bash'
+[22.235s] INFO:colcon.colcon_core.shell:Creating package script '/home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/package.zsh'
+[22.236s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/hanan/Maze_Project/install/yahboom_rosmaster/share/colcon-core/packages/yahboom_rosmaster)
+[39.173s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hanan/Maze_Project/src/maze_navigation': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/hanan/Maze_Project/build/maze_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hanan/Maze_Project/install/maze_navigation/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/maze_navigation build --build-base /home/hanan/Maze_Project/build/maze_navigation/build install --record /home/hanan/Maze_Project/build/maze_navigation/install.log --single-version-externally-managed install_data
+[41.157s] Level 1:colcon.colcon_core.environment:checking '/home/hanan/Maze_Project/install/maze_navigation' for CMake module files
+[41.160s] Level 1:colcon.colcon_core.environment:checking '/home/hanan/Maze_Project/install/maze_navigation' for CMake config files
+[41.191s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hanan/Maze_Project/src/maze_navigation' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/hanan/Maze_Project/build/maze_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hanan/Maze_Project/install/maze_navigation/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/maze_navigation build --build-base /home/hanan/Maze_Project/build/maze_navigation/build install --record /home/hanan/Maze_Project/build/maze_navigation/install.log --single-version-externally-managed install_data
+[41.202s] Level 1:colcon.colcon_core.environment:checking '/home/hanan/Maze_Project/install/maze_navigation/lib'
+[41.208s] Level 1:colcon.colcon_core.environment:checking '/home/hanan/Maze_Project/install/maze_navigation/bin'
+[41.208s] Level 1:colcon.colcon_core.environment:checking '/home/hanan/Maze_Project/install/maze_navigation/lib/pkgconfig/maze_navigation.pc'
+[41.209s] Level 1:colcon.colcon_core.environment:checking '/home/hanan/Maze_Project/install/maze_navigation/lib/python3.12/site-packages'
+[41.229s] Level 1:colcon.colcon_core.shell:create_environment_hook('maze_navigation', 'pythonpath')
+[41.230s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hanan/Maze_Project/install/maze_navigation/share/maze_navigation/hook/pythonpath.ps1'
+[41.253s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hanan/Maze_Project/install/maze_navigation/share/maze_navigation/hook/pythonpath.dsv'
+[41.257s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hanan/Maze_Project/install/maze_navigation/share/maze_navigation/hook/pythonpath.sh'
+[41.261s] Level 1:colcon.colcon_core.environment:checking '/home/hanan/Maze_Project/install/maze_navigation/bin'
+[41.261s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(maze_navigation)
+[41.262s] INFO:colcon.colcon_core.shell:Creating package script '/home/hanan/Maze_Project/install/maze_navigation/share/maze_navigation/package.ps1'
+[41.267s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/hanan/Maze_Project/install/maze_navigation/share/maze_navigation/package.dsv'
+[41.271s] INFO:colcon.colcon_core.shell:Creating package script '/home/hanan/Maze_Project/install/maze_navigation/share/maze_navigation/package.sh'
+[41.274s] INFO:colcon.colcon_core.shell:Creating package script '/home/hanan/Maze_Project/install/maze_navigation/share/maze_navigation/package.bash'
+[41.276s] INFO:colcon.colcon_core.shell:Creating package script '/home/hanan/Maze_Project/install/maze_navigation/share/maze_navigation/package.zsh'
+[41.278s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/hanan/Maze_Project/install/maze_navigation/share/colcon-core/packages/maze_navigation)
+[41.315s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[41.315s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[41.315s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[41.315s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[41.697s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[41.697s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[41.697s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[44.370s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[44.373s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hanan/Maze_Project/install/local_setup.ps1'
+[44.465s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/hanan/Maze_Project/install/_local_setup_util_ps1.py'
+[44.537s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hanan/Maze_Project/install/setup.ps1'
+[44.584s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hanan/Maze_Project/install/local_setup.sh'
+[44.589s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/hanan/Maze_Project/install/_local_setup_util_sh.py'
+[44.595s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hanan/Maze_Project/install/setup.sh'
+[44.625s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hanan/Maze_Project/install/local_setup.bash'
+[44.643s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hanan/Maze_Project/install/setup.bash'
+[44.705s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hanan/Maze_Project/install/local_setup.zsh'
+[44.737s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hanan/Maze_Project/install/setup.zsh'

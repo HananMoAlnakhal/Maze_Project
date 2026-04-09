@@ -1,0 +1,16 @@
+[0.113s] Invoking command in '/home/hanan/Maze_Project/build/yahboom_rosmaster': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hanan/rosbot_ws/install/rosbot_gazebo:/home/hanan/rosbot_ws/install/rosbot_controller:/home/hanan/rosbot_ws/install/rosbot_utils:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hanan/Maze_Project/build/yahboom_rosmaster -- -j2 -l2
+[0.180s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.724s] -- Found urdf_tutorial: 1.1.0 (/opt/ros/jazzy/share/urdf_tutorial/cmake)
+[0.740s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.927s] [31mCMake Error at /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:53 (message):
+[0.928s]   ament_package_xml() package name 'yahboom_rosmaster' in '/package.xml' does
+[0.928s]   not match current PROJECT_NAME 'yahboom_rosmaster_description'.  You must
+[0.928s]   call project() with the same package name before.
+[0.928s] Call Stack (most recent call first):
+[0.928s]   /opt/ros/jazzy/share/ament_lint_auto/cmake/ament_lint_auto_find_test_dependencies.cmake:31 (ament_package_xml)
+[0.928s]   CMakeLists.txt:36 (ament_lint_auto_find_test_dependencies)
+[0.928s] 
+[0.928s] [0m
+[0.931s] -- Configuring incomplete, errors occurred!
+[0.988s] gmake: *** [Makefile:226: cmake_check_build_system] Error 1
+[0.992s] Invoked command in '/home/hanan/Maze_Project/build/yahboom_rosmaster' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hanan/rosbot_ws/install/rosbot_gazebo:/home/hanan/rosbot_ws/install/rosbot_controller:/home/hanan/rosbot_ws/install/rosbot_utils:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hanan/Maze_Project/build/yahboom_rosmaster -- -j2 -l2

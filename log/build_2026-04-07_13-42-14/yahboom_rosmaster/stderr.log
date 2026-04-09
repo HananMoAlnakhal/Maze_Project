@@ -1,0 +1,6 @@
+[31mCMake Error at cmake_install.cmake:53 (file):
+  file INSTALL cannot find
+  "/home/hanan/Maze_Project/src/robo_body/yahboom_rosmaster/worlds": No such
+  file or directory.
+
+[0m

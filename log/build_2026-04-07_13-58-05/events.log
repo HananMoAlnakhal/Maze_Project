@@ -1,0 +1,249 @@
+[0.000000] (-) TimerEvent: {}
+[0.000351] (maze_navigation) JobQueued: {'identifier': 'maze_navigation', 'dependencies': OrderedDict()}
+[0.000424] (yahboom_rosmaster) JobQueued: {'identifier': 'yahboom_rosmaster', 'dependencies': OrderedDict()}
+[0.000514] (maze_navigation) JobStarted: {'identifier': 'maze_navigation'}
+[0.099154] (yahboom_rosmaster) JobStarted: {'identifier': 'yahboom_rosmaster'}
+[0.115652] (-) TimerEvent: {}
+[0.206525] (yahboom_rosmaster) JobProgress: {'identifier': 'yahboom_rosmaster', 'progress': 'cmake'}
+[0.222535] (-) TimerEvent: {}
+[0.279367] (yahboom_rosmaster) JobProgress: {'identifier': 'yahboom_rosmaster', 'progress': 'build'}
+[0.279534] (yahboom_rosmaster) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/hanan/Maze_Project/build/yahboom_rosmaster', '--', '-j2', '-l2'], 'cwd': '/home/hanan/Maze_Project/build/yahboom_rosmaster', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'hanan', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/hanan', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2577', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/hanan/Maze_Project/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'hanan', 'IGN_GAZEBO_MODEL_PATH': '/opt/ros/jazzy/share', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'hanan', 'TERM': 'xterm-256color', 'GAZEBO_MODEL_PATH': '/opt/ros/jazzy/share', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/hanan-VMware-Virtual-Platform:@/tmp/.ICE-unix/2544,unix/hanan-VMware-Virtual-Platform:/tmp/.ICE-unix/2544', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/3f24e3c5_da17_4ec0_bd77_e82fa2f7228e', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.CFOIN3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.116', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/hanan/Maze_Project/install/yahboom_rosmaster:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'IGN_GAZEBO_RESOURCE_PATH': '/opt/ros/jazzy/share', 'GAZEBO_RESOURCE_PATH': '/opt/ros/jazzy/share', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/hanan/Maze_Project/build/yahboom_rosmaster', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/hanan/Maze_Project/install/yahboom_rosmaster:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.326972] (-) TimerEvent: {}
+[0.525525] (-) TimerEvent: {}
+[0.669552] (-) TimerEvent: {}
+[0.777810] (-) TimerEvent: {}
+[0.889946] (-) TimerEvent: {}
+[0.997439] (-) TimerEvent: {}
+[1.104652] (-) TimerEvent: {}
+[1.211628] (-) TimerEvent: {}
+[1.332939] (-) TimerEvent: {}
+[1.459150] (-) TimerEvent: {}
+[1.566283] (-) TimerEvent: {}
+[1.694084] (-) TimerEvent: {}
+[1.797734] (-) TimerEvent: {}
+[1.917393] (-) TimerEvent: {}
+[2.022151] (-) TimerEvent: {}
+[2.124659] (-) TimerEvent: {}
+[2.231692] (-) TimerEvent: {}
+[2.339701] (-) TimerEvent: {}
+[2.436633] (yahboom_rosmaster) CommandEnded: {'returncode': 0}
+[2.442962] (-) TimerEvent: {}
+[2.504340] (yahboom_rosmaster) JobProgress: {'identifier': 'yahboom_rosmaster', 'progress': 'install'}
+[2.521853] (yahboom_rosmaster) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/hanan/Maze_Project/build/yahboom_rosmaster'], 'cwd': '/home/hanan/Maze_Project/build/yahboom_rosmaster', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'hanan', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/hanan', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2577', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/hanan/Maze_Project/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'hanan', 'IGN_GAZEBO_MODEL_PATH': '/opt/ros/jazzy/share', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'hanan', 'TERM': 'xterm-256color', 'GAZEBO_MODEL_PATH': '/opt/ros/jazzy/share', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/hanan-VMware-Virtual-Platform:@/tmp/.ICE-unix/2544,unix/hanan-VMware-Virtual-Platform:/tmp/.ICE-unix/2544', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/3f24e3c5_da17_4ec0_bd77_e82fa2f7228e', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.CFOIN3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.116', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/hanan/Maze_Project/install/yahboom_rosmaster:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'IGN_GAZEBO_RESOURCE_PATH': '/opt/ros/jazzy/share', 'GAZEBO_RESOURCE_PATH': '/opt/ros/jazzy/share', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/hanan/Maze_Project/build/yahboom_rosmaster', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/hanan/Maze_Project/install/yahboom_rosmaster:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[2.550594] (-) TimerEvent: {}
+[2.556787] (yahboom_rosmaster) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[2.557150] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes\n'}
+[2.557467] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/intel_realsense\n'}
+[2.557634] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/intel_realsense/visual\n'}
+[2.600527] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/intel_realsense/visual/d435.stl\n'}
+[2.600779] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rosmaster_x3\n'}
+[2.601420] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rosmaster_x3/visual\n'}
+[2.602056] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rosmaster_x3/visual/camera_link.STL\n'}
+[2.602546] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rosmaster_x3/visual/back_left_wheel_X3.STL\n'}
+[2.603752] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rosmaster_x3/visual/laser_link.STL\n'}
+[2.603902] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rosmaster_x3/visual/back_right_wheel_X3.STL\n'}
+[2.603994] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rosmaster_x3/visual/front_right_wheel_X3.STL\n'}
+[2.604079] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rosmaster_x3/visual/front_left_wheel_X3.STL\n'}
+[2.604160] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rosmaster_x3/visual/base_link_X3.STL\n'}
+[2.604669] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rplidar\n'}
+[2.605698] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rplidar/rplidar_s2.stl\n'}
+[2.608392] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf\n'}
+[2.630039] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/control\n'}
+[2.630994] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/robots\n'}
+[2.657071] (-) TimerEvent: {}
+[2.661566] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/robots/rosmaster_x3.urdf.xacro\n'}
+[2.663245] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/mech\n'}
+[2.686236] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/mech/mecanum_wheel.urdf.xacro\n'}
+[2.689558] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/mech/rosmaster_x3_base.urdf.xacro\n'}
+[2.689736] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/sensors\n'}
+[2.689854] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/sensors/lidar.urdf.xacro\n'}
+[2.689970] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/sensors/rgbd_camera.urdf.xacro\n'}
+[2.690058] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/sensors/imu.urdf.xacro\n'}
+[2.691142] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/launch\n'}
+[2.691443] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/launch/gazebo_launch.py\n'}
+[2.691714] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf\n'}
+[2.691983] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/control\n'}
+[2.701233] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/robots\n'}
+[2.701695] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/robots/rosmaster_x3.urdf.xacro\n'}
+[2.703838] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/mech\n'}
+[2.703947] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/mech/mecanum_wheel.urdf.xacro\n'}
+[2.704033] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/mech/rosmaster_x3_base.urdf.xacro\n'}
+[2.704141] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/sensors\n'}
+[2.704224] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/sensors/lidar.urdf.xacro\n'}
+[2.704305] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/sensors/rgbd_camera.urdf.xacro\n'}
+[2.704386] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/urdf/sensors/imu.urdf.xacro\n'}
+[2.704467] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes\n'}
+[2.704616] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/intel_realsense\n'}
+[2.704703] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/intel_realsense/visual\n'}
+[2.704784] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/intel_realsense/visual/d435.stl\n'}
+[2.704865] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rosmaster_x3\n'}
+[2.704945] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rosmaster_x3/visual\n'}
+[2.736661] (yahboom_rosmaster) StderrLine: {'line': b'\x1b[31mCMake Error at cmake_install.cmake:53 (file):\n'}
+[2.739539] (yahboom_rosmaster) StderrLine: {'line': b'  file INSTALL cannot find\n'}
+[2.742686] (yahboom_rosmaster) StderrLine: {'line': b'  "/home/hanan/Maze_Project/src/robo_body/yahboom_rosmaster/worlds": No such\n'}
+[2.742801] (yahboom_rosmaster) StderrLine: {'line': b'  file or directory.\n'}
+[2.742934] (yahboom_rosmaster) StderrLine: {'line': b'\n'}
+[2.743020] (yahboom_rosmaster) StderrLine: {'line': b'\x1b[0m\n'}
+[2.743101] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rosmaster_x3/visual/camera_link.STL\n'}
+[2.743195] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rosmaster_x3/visual/back_left_wheel_X3.STL\n'}
+[2.743277] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rosmaster_x3/visual/laser_link.STL\n'}
+[2.743358] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rosmaster_x3/visual/back_right_wheel_X3.STL\n'}
+[2.743438] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rosmaster_x3/visual/front_right_wheel_X3.STL\n'}
+[2.743519] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rosmaster_x3/visual/front_left_wheel_X3.STL\n'}
+[2.743598] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rosmaster_x3/visual/base_link_X3.STL\n'}
+[2.743693] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rplidar\n'}
+[2.743774] (yahboom_rosmaster) StdoutLine: {'line': b'-- Up-to-date: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/meshes/rplidar/rplidar_s2.stl\n'}
+[2.745315] (yahboom_rosmaster) CommandEnded: {'returncode': 1}
+[2.761450] (-) TimerEvent: {}
+[2.865354] (-) TimerEvent: {}
+[2.924727] (yahboom_rosmaster) JobEnded: {'identifier': 'yahboom_rosmaster', 'rc': 1}
+[2.972423] (-) TimerEvent: {}
+[3.077018] (-) TimerEvent: {}
+[3.181835] (-) TimerEvent: {}
+[3.284397] (-) TimerEvent: {}
+[3.397388] (-) TimerEvent: {}
+[3.506420] (-) TimerEvent: {}
+[3.613637] (-) TimerEvent: {}
+[3.720282] (-) TimerEvent: {}
+[3.826744] (-) TimerEvent: {}
+[3.933330] (-) TimerEvent: {}
+[4.036704] (-) TimerEvent: {}
+[4.142752] (-) TimerEvent: {}
+[4.248139] (-) TimerEvent: {}
+[4.354915] (-) TimerEvent: {}
+[4.462496] (-) TimerEvent: {}
+[4.569499] (-) TimerEvent: {}
+[4.679907] (-) TimerEvent: {}
+[4.780696] (-) TimerEvent: {}
+[4.889273] (-) TimerEvent: {}
+[4.994526] (-) TimerEvent: {}
+[5.101838] (-) TimerEvent: {}
+[5.215460] (-) TimerEvent: {}
+[5.317662] (-) TimerEvent: {}
+[5.424797] (-) TimerEvent: {}
+[5.535120] (-) TimerEvent: {}
+[5.640551] (-) TimerEvent: {}
+[5.747976] (-) TimerEvent: {}
+[5.857407] (-) TimerEvent: {}
+[5.965822] (-) TimerEvent: {}
+[6.073872] (-) TimerEvent: {}
+[6.186503] (-) TimerEvent: {}
+[6.291565] (-) TimerEvent: {}
+[6.398234] (-) TimerEvent: {}
+[6.501339] (-) TimerEvent: {}
+[6.609307] (-) TimerEvent: {}
+[6.714240] (-) TimerEvent: {}
+[6.817238] (-) TimerEvent: {}
+[6.924000] (-) TimerEvent: {}
+[7.032423] (-) TimerEvent: {}
+[7.141307] (-) TimerEvent: {}
+[7.248471] (-) TimerEvent: {}
+[7.356173] (-) TimerEvent: {}
+[7.459018] (-) TimerEvent: {}
+[7.566591] (-) TimerEvent: {}
+[7.671608] (-) TimerEvent: {}
+[7.780997] (-) TimerEvent: {}
+[7.888202] (-) TimerEvent: {}
+[7.989281] (-) TimerEvent: {}
+[8.098407] (-) TimerEvent: {}
+[8.200440] (-) TimerEvent: {}
+[8.307204] (-) TimerEvent: {}
+[8.414568] (-) TimerEvent: {}
+[8.521241] (-) TimerEvent: {}
+[8.628372] (-) TimerEvent: {}
+[8.735148] (-) TimerEvent: {}
+[8.842094] (-) TimerEvent: {}
+[8.948984] (-) TimerEvent: {}
+[9.054229] (-) TimerEvent: {}
+[9.160718] (-) TimerEvent: {}
+[9.267506] (-) TimerEvent: {}
+[9.374360] (-) TimerEvent: {}
+[9.481356] (-) TimerEvent: {}
+[9.589650] (-) TimerEvent: {}
+[9.697190] (-) TimerEvent: {}
+[9.803817] (-) TimerEvent: {}
+[9.905535] (-) TimerEvent: {}
+[10.008653] (-) TimerEvent: {}
+[10.116381] (-) TimerEvent: {}
+[10.224928] (-) TimerEvent: {}
+[10.334789] (-) TimerEvent: {}
+[10.446811] (-) TimerEvent: {}
+[10.553762] (-) TimerEvent: {}
+[10.661937] (-) TimerEvent: {}
+[10.768083] (-) TimerEvent: {}
+[10.882734] (-) TimerEvent: {}
+[10.995555] (-) TimerEvent: {}
+[11.111484] (-) TimerEvent: {}
+[11.222164] (-) TimerEvent: {}
+[11.324952] (-) TimerEvent: {}
+[11.432053] (-) TimerEvent: {}
+[11.540710] (-) TimerEvent: {}
+[11.668703] (-) TimerEvent: {}
+[11.783567] (-) TimerEvent: {}
+[11.902316] (-) TimerEvent: {}
+[12.010658] (-) TimerEvent: {}
+[12.128824] (-) TimerEvent: {}
+[12.235356] (-) TimerEvent: {}
+[12.367752] (-) TimerEvent: {}
+[12.483553] (-) TimerEvent: {}
+[12.593080] (-) TimerEvent: {}
+[12.715136] (-) TimerEvent: {}
+[12.834122] (-) TimerEvent: {}
+[12.936776] (-) TimerEvent: {}
+[13.045098] (-) TimerEvent: {}
+[13.152369] (-) TimerEvent: {}
+[13.259912] (-) TimerEvent: {}
+[13.367764] (-) TimerEvent: {}
+[13.478943] (-) TimerEvent: {}
+[13.610262] (-) TimerEvent: {}
+[13.720782] (-) TimerEvent: {}
+[13.944722] (-) TimerEvent: {}
+[14.059713] (-) TimerEvent: {}
+[14.188038] (-) TimerEvent: {}
+[14.319353] (-) TimerEvent: {}
+[14.448604] (-) TimerEvent: {}
+[14.600858] (-) TimerEvent: {}
+[14.707270] (-) TimerEvent: {}
+[14.816480] (-) TimerEvent: {}
+[14.939884] (-) TimerEvent: {}
+[15.072496] (-) TimerEvent: {}
+[15.178818] (-) TimerEvent: {}
+[15.286252] (-) TimerEvent: {}
+[15.393090] (-) TimerEvent: {}
+[15.507454] (-) TimerEvent: {}
+[15.630086] (-) TimerEvent: {}
+[15.829828] (-) TimerEvent: {}
+[15.957159] (-) TimerEvent: {}
+[16.084578] (-) TimerEvent: {}
+[16.202420] (-) TimerEvent: {}
+[16.340802] (-) TimerEvent: {}
+[16.458390] (-) TimerEvent: {}
+[16.561731] (-) TimerEvent: {}
+[16.718206] (-) TimerEvent: {}
+[16.847841] (-) TimerEvent: {}
+[16.982429] (-) TimerEvent: {}
+[17.086321] (-) TimerEvent: {}
+[17.230691] (-) TimerEvent: {}
+[17.333640] (-) TimerEvent: {}
+[17.467831] (-) TimerEvent: {}
+[17.582205] (-) TimerEvent: {}
+[17.685333] (-) TimerEvent: {}
+[17.790720] (-) TimerEvent: {}
+[17.899611] (-) TimerEvent: {}
+[18.010968] (-) TimerEvent: {}
+[18.117441] (-) TimerEvent: {}
+[18.224677] (-) TimerEvent: {}
+[18.331339] (-) TimerEvent: {}
+[18.434551] (-) TimerEvent: {}
+[18.537383] (-) TimerEvent: {}
+[18.644448] (-) TimerEvent: {}
+[18.748828] (-) TimerEvent: {}
+[18.863228] (-) TimerEvent: {}
+[19.010450] (-) TimerEvent: {}
+[19.119714] (-) TimerEvent: {}
+[19.237848] (-) TimerEvent: {}
+[19.361901] (-) TimerEvent: {}
+[19.505821] (-) TimerEvent: {}
+[19.611474] (-) TimerEvent: {}
+[19.626960] (maze_navigation) JobEnded: {'identifier': 'maze_navigation', 'rc': 'SIGINT'}
+[19.645478] (-) EventReactorShutdown: {}

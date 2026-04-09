@@ -1,0 +1,42 @@
+[0.060s] Invoking command in '/home/hanan/Maze_Project/build/yahboom_rosmaster': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hanan/rosbot_ws/install/rosbot_gazebo:/home/hanan/rosbot_ws/install/rosbot_controller:/home/hanan/rosbot_ws/install/rosbot_utils:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/hanan/Maze_Project/src/robo_body/yahboom_rosmaster -DCMAKE_INSTALL_PREFIX=/home/hanan/Maze_Project/install/yahboom_rosmaster
+[0.377s] -- The C compiler identification is GNU 13.3.0
+[0.720s] -- The CXX compiler identification is GNU 13.3.0
+[0.777s] -- Detecting C compiler ABI info
+[1.118s] -- Detecting C compiler ABI info - done
+[1.127s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.140s] -- Detecting C compile features
+[1.140s] -- Detecting C compile features - done
+[1.168s] -- Detecting CXX compiler ABI info
+[1.368s] -- Detecting CXX compiler ABI info - done
+[1.383s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.384s] -- Detecting CXX compile features
+[1.385s] -- Detecting CXX compile features - done
+[1.434s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.836s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.275s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.609s] -- Added test 'lint_cmake' to check CMake code style
+[2.614s] -- Added test 'xmllint' to check XML markup files
+[2.621s] -- Configuring done (2.5s)
+[2.626s] -- Generating done (0.0s)
+[2.629s] -- Build files have been written to: /home/hanan/Maze_Project/build/yahboom_rosmaster
+[2.639s] Invoked command in '/home/hanan/Maze_Project/build/yahboom_rosmaster' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hanan/rosbot_ws/install/rosbot_gazebo:/home/hanan/rosbot_ws/install/rosbot_controller:/home/hanan/rosbot_ws/install/rosbot_utils:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/hanan/Maze_Project/src/robo_body/yahboom_rosmaster -DCMAKE_INSTALL_PREFIX=/home/hanan/Maze_Project/install/yahboom_rosmaster
+[2.641s] Invoking command in '/home/hanan/Maze_Project/build/yahboom_rosmaster': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hanan/rosbot_ws/install/rosbot_gazebo:/home/hanan/rosbot_ws/install/rosbot_controller:/home/hanan/rosbot_ws/install/rosbot_utils:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hanan/Maze_Project/build/yahboom_rosmaster -- -j2 -l2
+[2.721s] Invoked command in '/home/hanan/Maze_Project/build/yahboom_rosmaster' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hanan/rosbot_ws/install/rosbot_gazebo:/home/hanan/rosbot_ws/install/rosbot_controller:/home/hanan/rosbot_ws/install/rosbot_utils:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hanan/Maze_Project/build/yahboom_rosmaster -- -j2 -l2
+[2.742s] Invoking command in '/home/hanan/Maze_Project/build/yahboom_rosmaster': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hanan/rosbot_ws/install/rosbot_gazebo:/home/hanan/rosbot_ws/install/rosbot_controller:/home/hanan/rosbot_ws/install/rosbot_utils:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hanan/Maze_Project/build/yahboom_rosmaster
+[2.758s] -- Install configuration: ""
+[2.758s] -- Installing: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/ament_index/resource_index/package_run_dependencies/yahboom_rosmaster
+[2.758s] -- Installing: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/ament_index/resource_index/parent_prefix_path/yahboom_rosmaster
+[2.759s] -- Installing: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/environment/ament_prefix_path.sh
+[2.759s] -- Installing: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/environment/ament_prefix_path.dsv
+[2.759s] -- Installing: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/environment/path.sh
+[2.759s] -- Installing: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/environment/path.dsv
+[2.760s] -- Installing: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/local_setup.bash
+[2.760s] -- Installing: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/local_setup.sh
+[2.760s] -- Installing: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/local_setup.zsh
+[2.761s] -- Installing: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/local_setup.dsv
+[2.761s] -- Installing: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/package.dsv
+[2.762s] -- Installing: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/ament_index/resource_index/packages/yahboom_rosmaster
+[2.762s] -- Installing: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/cmake/yahboom_rosmasterConfig.cmake
+[2.762s] -- Installing: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/cmake/yahboom_rosmasterConfig-version.cmake
+[2.762s] -- Installing: /home/hanan/Maze_Project/install/yahboom_rosmaster/share/yahboom_rosmaster/package.xml
+[2.765s] Invoked command in '/home/hanan/Maze_Project/build/yahboom_rosmaster' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hanan/rosbot_ws/install/rosbot_gazebo:/home/hanan/rosbot_ws/install/rosbot_controller:/home/hanan/rosbot_ws/install/rosbot_utils:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hanan/Maze_Project/build/yahboom_rosmaster
