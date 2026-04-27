@@ -1,2 +1,0 @@
-[console_scripts]
-potential_field_planner = maze_navigation.potential_field_planner:main

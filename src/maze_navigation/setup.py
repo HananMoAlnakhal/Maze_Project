@@ -29,6 +29,8 @@ setup(
             # TODO: Register your node executable here
             # Format: 'node_name = package_name.script_name:main'
             'potential_field_planner = maze_navigation.potential_field_planner:main',
+            'left_wall_follower = maze_navigation.left_wall_follower:main',
+            'gab_follower =maze_navigation.gab_follower:main',
         ],
     },
 )

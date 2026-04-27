@@ -1,12 +1,10 @@
 import os
-
 import xacro
 from ament_index_python.packages import get_package_share_directory
 from launch import LaunchDescription
 from launch.actions import IncludeLaunchDescription
 from launch.launch_description_sources import PythonLaunchDescriptionSource
 from launch_ros.actions import Node
-
 
 def generate_launch_description():
     # Package directories
@@ -20,16 +18,10 @@ def generate_launch_description():
     xacro_file = os.path.join(pkg_robot, "urdf", "robots", "rosmaster_x3.urdf.xacro")
     robot_description_raw = xacro.process_file(xacro_file).toxml()
 
-    # 1. Start Gazebo Sim with the custom world file
+    # 1. Start Gazebo Sim
     gz_sim_cmd = IncludeLaunchDescription(
         PythonLaunchDescriptionSource(
-            [
-                os.path.join(
-                    get_package_share_directory("ros_gz_sim"),
-                    "launch",
-                    "gz_sim.launch.py",
-                )
-            ]
+            [os.path.join(get_package_share_directory("ros_gz_sim"), "launch", "gz_sim.launch.py")]
         ),
         launch_arguments={"gz_args": f"-r {world_file}"}.items(),
     )
@@ -42,39 +34,42 @@ def generate_launch_description():
         parameters=[{"robot_description": robot_description_raw, "use_sim_time": True}],
     )
 
-    # 3. Spawn the robot in the maze
+    # 3. Spawn the robot
     start_robot_spawner_cmd = Node(
         package="ros_gz_sim",
         executable="create",
         arguments=[
-            "-topic",
-            "robot_description",
-            "-name",
-            "yahboom_bot",
-            "-x",
-            "0.5",
-            "-y",
-            "0.5",
-            "-z",
-            "0.2",
+            "-topic", "robot_description",
+            "-name", "yahboom_bot",
+            "-world", "maze_world",
+            "-x", "0.5",
+            "-y", "0.5",
+            "-z", "0.2",
+            "-Y", "1.5708",  # Adds 180 degrees Yaw (rotation on the ground)
         ],
         output="screen",
     )
 
-    # 4. Parameter Bridge (MATCHED TO YOUR WORLD NAME: maze_world)
+    # 4. The Bridge (Fixed syntax and directions)
     start_gazebo_ros_bridge_cmd = Node(
-        package="ros_gz_bridge",
-        executable="parameter_bridge",
+        package='ros_gz_bridge',
+        executable='parameter_bridge',
         arguments=[
-            "/cmd_vel@geometry_msgs/msg/Twist@gz.msgs.Twist",
-            "/odom@nav_msgs/msg/Odometry@gz.msgs.Odometry",
-            "/scan@sensor_msgs/msg/LaserScan@gz.msgs.LaserScan",
-            "/tf@tf2_msgs/msg/TFMessage@gz.msgs.Pose_V",
-            # Corrected the path from /world/empty to /world/maze_world
-            "/world/maze_world/model/yahboom_bot/joint_state@sensor_msgs/msg/JointState@gz.msgs.Model",
+            '/scan@sensor_msgs/msg/LaserScan[gz.msgs.LaserScan',
+            '/clock@rosgraph_msgs/msg/Clock[gz.msgs.Clock',
+            #'/model/yahboom_bot/imu@sensor_msgs/msg/Imu[gz.msgs.IMU',
+            '/model/yahboom_bot/cmd_vel@geometry_msgs/msg/Twist]gz.msgs.Twist',
+            
+            '/model/yahboom_bot/ground_truth@nav_msgs/msg/Odometry[gz.msgs.Odometry',
         ],
-        output="screen",
-    )
+        remappings=[
+            ('/model/yahboom_bot/ground_truth', '/ground_truth_pose'),
+            #('/model/yahboom_bot/imu', '/imu/data'),
+            ('/model/yahboom_bot/cmd_vel', '/cmd_vel'),
+           
+        ],
+        output='screen'
+    )   
 
     return LaunchDescription(
         [
@@ -82,5 +77,6 @@ def generate_launch_description():
             robot_state_publisher,
             start_robot_spawner_cmd,
             start_gazebo_ros_bridge_cmd,
+            # Removed the joint_state_broadcaster as the DiffDrive plugin handles states internally
         ]
     )
